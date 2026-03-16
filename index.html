@@ -1,0 +1,411 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>成都昆尹科技有限公司 - 官方网站</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Microsoft YaHei', 'Segoe UI', Arial, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background-color: #f8f9fa;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+        
+        /* 头部样式 */
+        header {
+            background: linear-gradient(135deg, #1a237e 0%, #283593 100%);
+            color: white;
+            padding: 2rem 0;
+            text-align: center;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+        }
+        
+        .logo-container {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            margin-bottom: 1.5rem;
+        }
+        
+        .logo {
+            max-width: 200px;
+            height: auto;
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+        }
+        
+        h1 {
+            font-size: 2.5rem;
+            margin-bottom: 0.5rem;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+        }
+        
+        .tagline {
+            font-size: 1.2rem;
+            opacity: 0.9;
+            margin-bottom: 1.5rem;
+        }
+        
+        /* 导航样式 */
+        nav {
+            background-color: #3949ab;
+            padding: 1rem 0;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+        }
+        
+        .nav-links {
+            display: flex;
+            justify-content: center;
+            list-style: none;
+            gap: 2rem;
+        }
+        
+        .nav-links a {
+            color: white;
+            text-decoration: none;
+            font-weight: 500;
+            padding: 0.5rem 1rem;
+            border-radius: 4px;
+            transition: background-color 0.3s;
+        }
+        
+        .nav-links a:hover {
+            background-color: rgba(255,255,255,0.1);
+        }
+        
+        /* 主要内容区域 */
+        main {
+            padding: 3rem 0;
+        }
+        
+        section {
+            background: white;
+            border-radius: 10px;
+            padding: 2.5rem;
+            margin-bottom: 2rem;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.08);
+        }
+        
+        h2 {
+            color: #1a237e;
+            border-bottom: 3px solid #3949ab;
+            padding-bottom: 0.8rem;
+            margin-bottom: 1.5rem;
+            font-size: 1.8rem;
+        }
+        
+        h3 {
+            color: #3949ab;
+            margin: 1.5rem 0 1rem;
+            font-size: 1.4rem;
+        }
+        
+        /* 服务项目样式 */
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 1.5rem;
+            margin-top: 1.5rem;
+        }
+        
+        .service-card {
+            background: #f5f7ff;
+            padding: 1.5rem;
+            border-radius: 8px;
+            border-left: 4px solid #3949ab;
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+        
+        .service-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+        }
+        
+        .service-card h4 {
+            color: #1a237e;
+            margin-bottom: 0.8rem;
+            font-size: 1.2rem;
+        }
+        
+        /* 合作伙伴样式 */
+        .partners {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 2rem;
+            margin-top: 1.5rem;
+            padding: 2rem;
+            background: #f8f9fa;
+            border-radius: 8px;
+        }
+        
+        .partner-placeholder {
+            width: 150px;
+            height: 80px;
+            background: linear-gradient(135deg, #e0e0e0 0%, #f5f5f5 100%);
+            border-radius: 8px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #666;
+            font-weight: bold;
+            border: 2px dashed #ccc;
+        }
+        
+        .partner-logo {
+            width: 150px;
+            height: 80px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+        
+        .partner-logo:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+        }
+        
+        .partner-logo img {
+            max-width: 100%;
+            max-height: 100%;
+            object-fit: contain;
+        }
+        
+        /* 联系方式样式 */
+        .contact-info {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 1rem;
+            margin-top: 1.5rem;
+        }
+        
+        .email-link {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            background: #1a237e;
+            color: white;
+            padding: 1rem 2rem;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: 500;
+            transition: background-color 0.3s, transform 0.3s;
+        }
+        
+        .email-link:hover {
+            background: #3949ab;
+            transform: scale(1.05);
+        }
+        
+        /* 页脚样式 */
+        footer {
+            background: #1a237e;
+            color: white;
+            text-align: center;
+            padding: 2rem 0;
+            margin-top: 3rem;
+        }
+        
+        .footer-content {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+        
+        /* 响应式设计 */
+        @media (max-width: 768px) {
+            h1 {
+                font-size: 2rem;
+            }
+            
+            .nav-links {
+                flex-direction: column;
+                align-items: center;
+                gap: 0.5rem;
+            }
+            
+            section {
+                padding: 1.5rem;
+            }
+            
+            .services-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- 头部 -->
+    <header>
+        <div class="container">
+            <div class="logo-container">
+                <img src="kunyin_logo.jpg" alt="昆尹科技 Logo" class="logo">
+            </div>
+            <h1>成都昆尹科技有限公司</h1>
+            <p class="tagline">提供专业优质的定制服务 | Provide professional and high quality customized service</p>
+        </div>
+    </header>
+
+    <!-- 导航 -->
+    <nav>
+        <div class="container">
+            <ul class="nav-links">
+                <li><a href="#home"><i class="fas fa-home"></i> 首页</a></li>
+                <li><a href="#about"><i class="fas fa-building"></i> 关于我们</a></li>
+                <li><a href="#services"><i class="fas fa-laptop-code"></i> 产品服务</a></li>
+                <li><a href="#partners"><i class="fas fa-handshake"></i> 合作伙伴</a></li>
+                <li><a href="#contact"><i class="fas fa-envelope"></i> 联系我们</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- 主要内容 -->
+    <main class="container">
+        <!-- 关于我们 -->
+        <section id="about">
+            <h2><i class="fas fa-info-circle"></i> 关于我们</h2>
+            <p>昆尹科技是一家IT与互联网公司，是一家集研发、生产、销售、服务为一体的高新技术企业，注册资本1000万。拥有一支团结合作、富有经验、充满激情的骨干团队。</p>
+            <p>立足于发挥自身优势，聚集网络精英，本着团结协作、奋力拼搏、勇于创新的开拓精神，力争做网站软件市场的"主导者"、网络技术的"引领者"、客户服务的"佼佼者"，争创业界一流的网络服务公司。</p>
+            <p>我们拥有众多前端、后端、策划、运营等各类技术人才。我们致力于为客户提供最便捷、最省心、最完美的服务。</p>
+        </section>
+
+        <!-- 产品服务 -->
+        <section id="services">
+            <h2><i class="fas fa-laptop-code"></i> 产品与服务</h2>
+            <p>我们提供全方位的IT解决方案和定制开发服务，满足不同客户的需求。</p>
+            
+            <div class="services-grid">
+                <div class="service-card">
+                    <h4><i class="fas fa-mobile-alt"></i> 移动开发</h4>
+                    <p>Android、iOS原生开发，微信、头条、百度、支付宝小程序开发，微信公众号，H5开发等。</p>
+                </div>
+                
+                <div class="service-card">
+                    <h4><i class="fas fa-shopping-cart"></i> APP定制开发服务</h4>
+                    <p>Android和iOS版本的电商APP、教育APP、文章类、新闻类、企业网站类APP等定制开发。</p>
+                </div>
+                
+                <div class="service-card">
+                    <h4><i class="fas fa-code"></i> 各大厂小程序定制开发</h4>
+                    <p>微信、QQ、百度、今日头条、支付宝等小程序开发定制，微信公众号定制开发，微信公众号对接后端PC端定制开发。</p>
+                </div>
+                
+                <div class="service-card">
+                    <h4><i class="fas fa-globe"></i> Web网站开发</h4>
+                    <p>静态网站，PHP、JSP动态网站及API开发等，企业静态/动态网站建设定制，个人/企业展示类网站建设与定制。</p>
+                </div>
+                
+                <div class="service-card">
+                    <h4><i class="fas fa-cloud-upload-alt"></i> APP代上架服务</h4>
+                    <p>代客上架APP至全国各大应用市场，提供专业的上架指导和支持服务。</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- 合作伙伴 -->
+        <section id="partners">
+            <h2><i class="fas fa-handshake"></i> 合作伙伴</h2>
+            <p>我们与多家知名企业建立了长期稳定的合作关系，共同为客户提供更优质的服务。</p>
+            
+            <div class="partners">
+                <div class="partner-logo">
+                    <img src="partner1_logo.jpeg" alt="合作伙伴1" style="max-width: 150px; height: auto;">
+                </div>
+                <div class="partner-logo">
+                    <img src="partner2_logo.png" alt="合作伙伴2" style="max-width: 150px; height: auto;">
+                </div>
+            </div>
+        </section>
+
+        <!-- 联系我们 -->
+        <section id="contact">
+            <h2><i class="fas fa-envelope"></i> 联系我们</h2>
+            <p>欢迎与我们联系，获取更多关于我们服务的信息或咨询定制开发需求。</p>
+            
+            <div class="contact-info">
+                <a href="mailto:1186184058@qq.com" class="email-link">
+                    <i class="fas fa-envelope"></i>
+                    联系邮箱：1186184058@qq.com
+                </a>
+                <p>我们将在收到邮件后24小时内回复您。</p>
+            </div>
+        </section>
+    </main>
+
+    <!-- 页脚 -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <h3>成都昆尹科技有限公司</h3>
+                <p>专业IT解决方案提供商 | 定制开发专家</p>
+                <p style="margin-top: 1rem; opacity: 0.8;">
+                    &copy; 2025 成都昆尹科技有限公司 版权所有
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // 平滑滚动
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const targetId = this.getAttribute('href');
+                if(targetId === '#') return;
+                
+                const targetElement = document.querySelector(targetId);
+                if(targetElement) {
+                    window.scrollTo({
+                        top: targetElement.offsetTop - 80,
+                        behavior: 'smooth'
+                    });
+                }
+            });
+        });
+        
+        // 导航高亮
+        window.addEventListener('scroll', function() {
+            const sections = document.querySelectorAll('section');
+            const navLinks = document.querySelectorAll('.nav-links a');
+            
+            let current = '';
+            sections.forEach(section => {
+                const sectionTop = section.offsetTop;
+                const sectionHeight = section.clientHeight;
+                if(scrollY >= (sectionTop - 100)) {
+                    current = section.getAttribute('id');
+                }
+            });
+            
+            navLinks.forEach(link => {
+                link.classList.remove('active');
+                if(link.getAttribute('href') === `#${current}`) {
+                    link.classList.add('active');
+                }
+            });
+        });
+    </script>
+</body>
+</html>
